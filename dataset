@@ -1,0 +1,11 @@
+OrderID	Date	Product	Category	Region	Salesperson	QuantitySold	UnitPrice	Revenue	CustomerSegment
+1001	01-01-2026	Laptop X	Electronics	North	Alice	2	1200	2400	Retail
+1002	02-01-2026	Smartphone Y	Electronics	South	Bob	5	600	3000	Online
+1003	03-01-2026	Jeans Z	Apparel	East	Charlie	10	40	400	Retail
+1004	04-01-2026	Headphones A	Electronics	West	Alice	7	80	560	Wholesale
+1005	05-01-2026	T-Shirt B	Apparel	North	Bob	20	20	400	Retail
+1006	06-01-2026	Laptop X	Electronics	East	Charlie	1	1200	1200	Online
+1007	07-01-2026	Jeans Z	Apparel	North	Bob	2	1200	2600	online
+1008	08-01-2026	Laptop X	Apparel	West	Charlie	5	80	300	Retail
+1009	09-01-2026	Headphones A	Electronics	South	Alice	18	50	600	Wholesale
+1010	10-01-2026	Smartphone Y	Apparel	East	Alice	6	300	500	Retail
